@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Agricultural earth tones with satellite imagery aesthetic */
+    --background: 42 47% 97%;
+    --foreground: 158 28% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 158 28% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 158 28% 15%;
+
+    /* Deep agricultural green */
+    --primary: 158 64% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Earth brown/tan */
+    --secondary: 32 34% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 42 47% 92%;
+    --muted-foreground: 158 18% 42%;
+
+    /* Satellite blue accent */
+    --accent: 210 90% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Critical stress red */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Health indicators */
+    --success: 142 76% 36%;
+    --warning: 45 93% 47%;
+    --danger: 0 72% 51%;
+
+    --border: 42 30% 85%;
+    --input: 42 30% 85%;
+    --ring: 158 64% 42%;
+
+    --radius: 0.75rem;
+
+    /* Gradients for data visualization */
+    --gradient-healthy: linear-gradient(135deg, hsl(142, 76%, 36%), hsl(158, 64%, 42%));
+    --gradient-stressed: linear-gradient(135deg, hsl(45, 93%, 47%), hsl(32, 85%, 55%));
+    --gradient-critical: linear-gradient(135deg, hsl(0, 72%, 51%), hsl(15, 85%, 45%));
+    --gradient-satellite: linear-gradient(180deg, hsl(210, 90%, 52%), hsl(220, 85%, 45%));
+
+    /* Shadows with earth tones */
+    --shadow-card: 0 4px 6px -1px hsl(158 28% 15% / 0.1);
+    --shadow-elevated: 0 10px 15px -3px hsl(158 28% 15% / 0.15);
+
+    --sidebar-background: 158 28% 15%;
+    --sidebar-foreground: 42 47% 97%;
+    --sidebar-primary: 158 64% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 158 35% 22%;
+    --sidebar-accent-foreground: 42 47% 97%;
+    --sidebar-border: 158 25% 25%;
+    --sidebar-ring: 158 64% 42%;
+  }
+
+  .dark {
+    --background: 158 28% 8%;
+    --foreground: 42 47% 97%;
+
+    --card: 158 28% 12%;
+    --card-foreground: 42 47% 97%;
+
+    --popover: 158 28% 12%;
+    --popover-foreground: 42 47% 97%;
+
+    --primary: 158 64% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 32 34% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 158 20% 18%;
+    --muted-foreground: 42 35% 72%;
+
+    --accent: 210 90% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --warning: 45 93% 47%;
+    --danger: 0 72% 51%;
+
+    --border: 158 25% 20%;
+    --input: 158 25% 20%;
+    --ring: 158 64% 42%;
+
+    --sidebar-background: 158 28% 8%;
+    --sidebar-foreground: 42 47% 97%;
+    --sidebar-primary: 158 64% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 158 25% 15%;
+    --sidebar-accent-foreground: 42 47% 97%;
+    --sidebar-border: 158 25% 18%;
+    --sidebar-ring: 158 64% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
